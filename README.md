@@ -10,4 +10,4 @@ This repository holds the full 8Hats Checkup package for company pilots: the sta
 
 The local `debug-bundle/` folder never leaves your computer.
 
-Package: `8hats-checkup-company.zip`, SHA-256 `45ecdaccc14f707c05d62214cb51ca8f092e42f2b927d5911b7c8377aa74b110`.
+Package: `8hats-checkup-company.zip`, SHA-256 `035502bdc749531b2d43c0ee7225d9b8b60b5f9be392310681f6f62c8ebb7953`.
