@@ -8,4 +8,4 @@ This repository holds the 8Hats Checkup package for company pilots. It is the 8h
 2. Paste the whole text of [PROMPT.md](PROMPT.md) into a new chat.
 3. Follow what your AI assistant shows. At the end it asks once whether to upload your results to your 8Hats account. Nothing is uploaded without your yes.
 
-Package: `8hats-checkup-company.zip`, SHA-256 `60c788c0f3c0355e064d1f9017e8281bca9a72c79f12e99b972735204b57f25f`.
+Package: `8hats-checkup-company.zip`, SHA-256 `c03bde442db7b2fb0c77d669f0f6952013d64f45db95363eecc5cf9b2b70cc83`.
